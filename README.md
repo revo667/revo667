@@ -15,7 +15,7 @@
   <a href="https://discord.gg/667" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="57" height="40" alt="discord logo" />
   </a>
-  <a href="telegram/@revo667" target="_blank">
+  <a href="telegram/@loresche" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="57" height="40" alt="telegram logo" />
   </a>
 </div>
