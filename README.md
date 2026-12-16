@@ -22,22 +22,6 @@
 
 ###
 
-<div align="center">
-<a href="https://discord.com/users/1118833327307227236"><img src="https://www.revo667.com/api/discord-card" width="48%" alt="Discord"></a>
-<a href="https://open.spotify.com/user/9ttuzen39eqy21vbhq9b3zuak"><img src="https://spotify-recently-played.jeffreyca.workers.dev/api?user=9ttuzen39eqy21vbhq9b3zuak&bg_color=000000&text_color=4d167d&artist_color=413d4a&logo_color=4d167d&count=5" width="48%" alt="Spotify Recently Played"></a>
-</div>
-
-###
-
-<div data-importer="profile-views" align="center">
-  <img
-    data-importer="profile-views"
-    src="https://count.getloli.com/@:revo667?theme=original-old&padding=4&offset=5&scale=1&align=top&pixelated=1&darkmode=auto"
-  />
-</div>
-
-###
-
 <div data-importer="border">
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=undefined" />
 </div>
